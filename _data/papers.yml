@@ -100,3 +100,18 @@
     single label.
   tags: [machine learning, gamma rays, Fermi-LAT]
   project:
+
+
+ title: "Analysing the Prospects of Perovskite Solar Cells within the Purview of Recent Scientific Advancements"
+  authors: "Bhat, A., Dhamaniya, B. P., Chhillar, P., Korukonda, T. B., Rawat, G., Pathak, S. K."
+  year: 2018
+  journal: "Crystals 8, 242"
+  doi: 10.3390/cryst8060242
+  arxiv:            # none
+  ads:              # none
+  summary: >-
+    A review of recent progress in perovskite solar cells, covering efficiency,
+    stability and cost, with a short case study of how quickly they repay the energy
+    used to make them.
+  tags: [perovskite solar cells, photovoltaics, review]
+  project:

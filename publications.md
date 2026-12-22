@@ -6,7 +6,8 @@ class: wide   # wider layout + Proxima Nova / Figtree (see style.css)
 ---
 # First-author papers
 
-<p class="lead">I study runaway stars, and especially the white dwarfs flung out at extreme speeds when their companion explodes.</p>
+<p class="lead">I mainly study runaway stars, especially compact stars flung out at extreme speeds when their companion explodes. I am also interested in 
+high-energy physics phenomena, and machine learning applications.</p>
 
 <!-- Papers come from _data/papers.yml; edit that file to add or change entries. -->
 <ol class="papers">
