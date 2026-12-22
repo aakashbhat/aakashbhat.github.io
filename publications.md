@@ -16,8 +16,8 @@ high-energy physics phenomena, and machine learning applications.</p>
     <div class="paper-side">
       <div class="paper-meta">{{ p.year }}<br>{{ p.journal }}</div>
       <div class="paper-links">
-        <a href="https://arxiv.org/abs/{{ p.arxiv }}">arXiv</a>
-        <a href="{{ p.ads }}">ADS</a>
+        {% if p.arxiv %}<a href="https://arxiv.org/abs/{{ p.arxiv }}">arXiv</a>{% endif %}
+        {% if p.ads %}<a href="{{ p.ads }}">ADS</a>{% endif %}
         <a href="https://doi.org/{{ p.doi }}">DOI</a>
         {% if p.project %}<a class="project" href="{{ p.project | relative_url }}">Project</a>{% endif %}
       </div>
